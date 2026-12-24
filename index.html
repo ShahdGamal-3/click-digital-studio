@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>click. Digital Studio — دعوات رقمية</title>
 <meta name="claude:search" content="موقع استوديو click للدعوات الرقمية التفاعلية للأفراح والخطوبة وكتب الكتاب وأعياد الميلاد، فيه معرض تصاميم بيتفتح على شاشة موبايل، تجربة كتابة الأسماء، شرح المميزات، الباقات والأسعار، وأنواع تانية زي بوست الصورة والستوري والكارت المطبوع بـ QR. بنفسجي وليلكي، وضع فاتح وداكن.">
-<meta name="description" content="click. Digital Studio — دعوات رقمية تفاعلية فاخرة، بوستات وستوري وكروت مطبوعة لكل المناسبات.">
+<meta name="description" content="click. Digital Studio — دعوات رقمية تفاعلية فاخرة، بوستات وكروت مطبوعة لكل المناسبات.">
 <link rel="icon" href="fav.png">
 <script>try{if(localStorage.getItem('click-lang')==='en'){const h=document.documentElement;h.lang='en';h.dir='ltr';h.classList.add('tr-wait');window.SITE_LANG='en'}}catch(e){}</script><style>html.tr-wait body{visibility:hidden}</style>
 <script>try{const t=localStorage.getItem('click-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>
@@ -71,7 +71,7 @@ section{position:relative}
 .bk[hidden]{display:none}.bk:hover{transform:translateX(3px);background:var(--soft)}.bk svg{width:18px;height:18px}
 @media(max-width:560px){.bk span{display:none}.bk{width:42px;padding:0;justify-content:center}.logo{width:100px}}
 .lgb{font:800 14px "Tajawal";color:var(--brand)}[data-theme=dark] .lgb{color:var(--lilac)}
-.nav{transition:transform .45s cubic-bezier(.2,.8,.2,1)}.nav.hid{transform:translateY(-140%)}
+.nav{transition:transform .45s cubic-bezier(.2,.8,.2,1)}.nav.hid{transform:none}
 @media(min-width:941px) and (max-width:1290px){.nav .wrap{max-width:calc(100% - 28px)}}
 @media(min-width:941px){.nav .bk{order:0}.nav .logo{order:1}.nav #lang{order:2}.nav #theme{order:3}.nav .links{order:4;margin-inline-start:6px}.nav .btn.g{order:5;margin-inline-start:auto}}
 @media(max-width:940px){.nav{top:8px}.nav .wrap{flex-wrap:wrap;height:auto;margin:0 10px;padding:8px 8px 0 14px;gap:8px;row-gap:2px;border-radius:24px}.nav .btn.g{display:none}.burger{display:none!important}
@@ -107,14 +107,14 @@ section{position:relative}
 .hero .orn i{width:12px;height:12px;background:currentColor;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%)}
 .strip{position:relative;margin:34px 0 30px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);direction:ltr}
 .strip{touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}.strip.drag{cursor:grabbing}
-.strip .row{display:flex;gap:24px;width:max-content;align-items:center;padding:26px 0;will-change:transform}
+.strip .row{display:flex;gap:24px;width:max-content;align-items:center;padding:26px 0}
 .strip .sp i{pointer-events:none}
 @keyframes strip{to{transform:translateX(-50%)}}
 .sp{position:relative;flex:none;width:162px;aspect-ratio:390/844;border-radius:28px;padding:6px;border:0;cursor:pointer;background:linear-gradient(145deg,#3d2547,#140a19);box-shadow:0 22px 44px rgba(70,20,90,.22),inset 0 0 0 1.5px rgba(255,255,255,.14);transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s}
 .sp:nth-child(even){transform:translateY(18px)}
 .sp:hover{transform:translateY(-10px) scale(1.06);box-shadow:0 34px 60px rgba(70,20,90,.35),inset 0 0 0 1.5px rgba(255,255,255,.14);z-index:2}
 .sp::after{content:"";position:absolute;top:11px;left:50%;width:30%;height:12px;margin-left:-15%;border-radius:12px;background:#000}
-.sp i{display:block;width:100%;height:100%;border-radius:23px;background-size:cover;background-position:center top}
+.sp i{display:block;width:100%;height:100%;border-radius:23px;overflow:hidden;background:linear-gradient(160deg,#f6ecfb,#e7d3f1)}.sp i img{display:block;width:100%;height:100%;object-fit:cover;object-position:center top;-webkit-user-drag:none}
 .sp em{position:absolute;left:50%;bottom:14px;transform:translate(-50%,8px);font:700 12px "Tajawal";font-style:normal;white-space:nowrap;padding:5px 12px;border-radius:20px;background:rgba(255,255,255,.94);color:#69207a;opacity:0;transition:.3s;direction:rtl}
 .sp:hover em{opacity:1;transform:translate(-50%,0)}
 .sp .c1,.sp .c2{position:absolute;top:22px;font:700 10.5px "Tajawal";padding:3px 8px;border-radius:10px;direction:rtl;z-index:2;white-space:nowrap}.sp .c1{right:12px;background:#69207a;color:#fff}.sp .c2{left:12px;background:rgba(255,255,255,.94);color:#69207a}
@@ -145,24 +145,70 @@ section{position:relative}
 
 <!-- ============ STATS ============ -->
 <style>
-.stats{padding:56px 0 10px}
-.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.stt{position:relative;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:26px 18px;text-align:center;box-shadow:0 18px 44px var(--shadow);overflow:hidden}
-.stt::before{content:"";position:absolute;inset:auto -40% -70% -40%;height:120%;background:radial-gradient(circle,rgba(205,133,239,.22),transparent 60%)}
-.stt b{position:relative;display:block;font:800 clamp(38px,4.4vw,56px)/1.1 "Baloo Bhaijaan 2";background:linear-gradient(120deg,var(--brand2),var(--lilac));-webkit-background-clip:text;background-clip:text;color:transparent}
-.stt span{position:relative;display:block;margin-top:8px;color:var(--mut);font:700 15px "Tajawal"}
-@media(max-width:760px){.stats .wrap{grid-template-columns:1fr 1fr;gap:12px}.stt{padding:20px 12px}}
+.stats{padding:64px 0 16px}
+.stats .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.stt{position:relative;isolation:isolate;border-radius:32px;padding:38px 24px 30px;min-height:330px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;text-align:center;background:var(--card);box-shadow:0 22px 50px var(--shadow);transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s;opacity:0;transform:translateY(40px) scale(.96)}
+.stt.in{opacity:1;transform:none}.stt:nth-child(2){transition-delay:.12s}.stt:nth-child(3){transition-delay:.24s}
+.stt::before{content:"";position:absolute;inset:-1.5px;border-radius:33px;z-index:-2;background:conic-gradient(from var(--sa,0deg),rgba(205,133,239,.15),#cd85ef,#69207a,rgba(205,133,239,.15) 40%,rgba(205,133,239,.15));animation:sspin 7s linear infinite}
+.stt::after{content:"";position:absolute;inset:0;border-radius:32px;z-index:-1;background:radial-gradient(120% 80% at 50% 110%,rgba(205,133,239,.22),transparent 60%),var(--card)}
+@property --sa{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes sspin{to{--sa:360deg}}
+.stt.in:hover{transform:translateY(-10px);box-shadow:0 34px 70px rgba(105,32,122,.25)}
+.stt b{position:relative;display:block;font:800 clamp(52px,5.6vw,74px)/1 "Baloo Bhaijaan 2";background:linear-gradient(120deg,var(--brand2),var(--lilac),var(--brand2));background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine2 4s linear infinite;margin-top:18px}
+@keyframes shine2{to{background-position:-200% 0}}
+.stt span{display:block;margin-top:8px;color:var(--txt);font:800 19px "Tajawal"}
+.stt .viz{position:relative;width:100%;height:150px;display:grid;place-items:center}
+/* card 1: fan of phones */
+.sfan{position:relative;width:220px;height:150px}
+.sfan i{position:absolute;left:50%;bottom:0;width:62px;aspect-ratio:390/844;margin-left:-31px;border-radius:11px;border:3px solid #1e1424;background:#eee center top/cover;box-shadow:0 12px 26px rgba(60,20,80,.28);transform-origin:50% 120%;transition:transform .8s cubic-bezier(.2,.8,.2,1),background-image .4s}
+.sfan i:nth-child(1){z-index:0;transform:translateX(-95%) rotate(-24deg)}.sfan i:nth-child(2){z-index:1;transform:translateX(-50%) rotate(-12deg)}.sfan i:nth-child(3){z-index:1;transform:translateX(50%) rotate(12deg)}.sfan i:nth-child(4){z-index:0;transform:translateX(95%) rotate(24deg)}
+.sfan i:nth-child(5){z-index:2;transform:translateY(-8px) scale(1.08)}
+.stt:hover .sfan i:nth-child(1){transform:translateX(-118%) rotate(-30deg)}.stt:hover .sfan i:nth-child(2){transform:translateX(-62%) rotate(-15deg)}.stt:hover .sfan i:nth-child(3){transform:translateX(62%) rotate(15deg)}.stt:hover .sfan i:nth-child(4){transform:translateX(118%) rotate(30deg)}.stt:hover .sfan i:nth-child(5){transform:translateY(-18px) scale(1.14)}
+.sfan i.sw{animation:swp .6s ease}@keyframes swp{50%{filter:brightness(1.4) blur(1px)}}
+/* card 2: type tiles */
+.stypes{display:flex;gap:10px}
+.stypes div{width:58px;display:flex;flex-direction:column;align-items:center;gap:6px;font:700 11px/1.2 "Tajawal";color:var(--mut);transition:transform .4s,color .4s}
+.stypes i{width:54px;height:54px;border-radius:18px;display:grid;place-items:center;background:var(--soft);color:var(--brand2);transition:background .4s,color .4s,box-shadow .4s,transform .4s}
+.stypes svg{width:24px;height:24px}
+.stypes div.on{transform:translateY(-8px);color:var(--brand2)}
+.stt .viz:has(.stypes){display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}.stn{display:none;padding:3px 12px;border-radius:20px;background:var(--soft);color:var(--brand2);font:800 13px "Tajawal";transition:opacity .25s,transform .25s}.stn.out{opacity:0;transform:translateY(4px)}[data-theme=dark] .stn{color:var(--lilac)}
+@media(max-width:860px){.stn{display:block}}@media(max-width:560px){.stn{font-size:10.5px;padding:2px 8px}.stt .viz:has(.stypes){gap:5px}}
+.stypes div.on i{background:linear-gradient(140deg,#cd85ef,#69207a);color:#fff;box-shadow:0 12px 24px rgba(105,32,122,.35);transform:rotate(-6deg)}
+[data-theme=dark] .stypes div.on{color:var(--lilac)}
+/* card 3: language toggle */
+.slang{display:flex;flex-direction:column;align-items:center;gap:14px}
+.slang .tg2{position:relative;width:132px;height:48px;border-radius:30px;background:var(--soft);display:flex;align-items:center;justify-content:space-around;font:800 16px "Tajawal";color:var(--mut)}
+.slang .tg2 em{position:absolute;top:4px;right:4px;width:62px;height:40px;border-radius:24px;background:linear-gradient(140deg,#cd85ef,#69207a);box-shadow:0 8px 18px rgba(105,32,122,.35);transition:right .55s cubic-bezier(.6,0,.2,1)}
+.slang .tg2 span{position:relative;z-index:1;margin:0;font:800 16px "Tajawal";color:inherit;transition:color .4s;width:62px}
+.slang .tg2 span.on{color:#fff}
+.slang.en .tg2 em{right:66px}
+.slang .bub{min-width:170px;padding:10px 18px;border-radius:18px 18px 4px 18px;background:var(--card);border:1px solid var(--line);box-shadow:0 10px 22px var(--shadow);font:700 16px "Tajawal";color:var(--txt);transition:opacity .3s,transform .3s}
+.slang .bub.out{opacity:0;transform:translateY(6px)}
+@media(max-width:860px){.stats .wrap{gap:12px}.stt{min-height:250px;padding:26px 12px 22px;border-radius:26px}.stt::before{border-radius:27px}.stt::after{border-radius:26px}.stt span{font-size:15px}.stt .viz{height:120px}.sfan{width:150px;height:120px}.sfan i{width:50px;margin-left:-25px;border-width:2px;border-radius:9px}.stypes{display:grid;grid-template-columns:1fr 1fr;gap:8px}.stypes div{width:auto;font-size:0;gap:0}.stypes i{width:44px;height:44px;border-radius:14px}.stypes svg{width:20px;height:20px}.slang .bub{min-width:0;font-size:13px;padding:8px 12px}}
+@media(max-width:560px){.stats{padding:40px 0 8px}.stats .wrap{gap:8px;padding:0 12px}.stt{min-height:0;padding:16px 6px 14px;border-radius:20px}.stt::before{border-radius:21px}.stt::after{border-radius:20px}.stt b{font-size:34px!important;margin-top:8px}.stt span{font-size:11.5px;line-height:1.35;margin-top:4px}.stt .viz{height:78px}.sfan{width:96px;height:78px}.sfan i:nth-child(1),.stt:hover .sfan i:nth-child(1){transform:translateX(-68%) rotate(-20deg)}.sfan i:nth-child(2),.stt:hover .sfan i:nth-child(2){transform:translateX(-36%) rotate(-10deg)}.sfan i:nth-child(3),.stt:hover .sfan i:nth-child(3){transform:translateX(36%) rotate(10deg)}.sfan i:nth-child(4),.stt:hover .sfan i:nth-child(4){transform:translateX(68%) rotate(20deg)}.sfan i{width:32px;margin-left:-16px;border-radius:6px;box-shadow:0 6px 12px rgba(60,20,80,.25)}.stypes{gap:5px}.stypes i{width:30px;height:30px;border-radius:10px}.stypes svg{width:15px;height:15px}.stypes div.on{transform:translateY(-3px)}.slang{gap:8px}.slang .tg2{width:84px;height:32px}.slang .tg2 em{top:3px;right:3px;width:40px;height:26px}.slang.en .tg2 em{right:41px}.slang .tg2 span{width:40px;font-size:12px}.slang .bub{font-size:10.5px;padding:5px 8px;border-radius:12px 12px 3px 12px;max-width:100px}}
+@media(prefers-reduced-motion:reduce){.stt::before,.stt b{animation:none}.stt{opacity:1;transform:none}}
+@media(max-width:560px){.shots.three{flex-direction:column;align-items:center;gap:22px}.shots.three .shot{flex:none;width:72%;max-width:none}.shots.three .shot img{width:100%;height:auto}.shots.three .shot span{font-size:12px;white-space:nowrap}
+.fpanel .vrow,.vrow{flex-direction:column;align-items:center;gap:56px}.fpanel .vph,.vph{width:66%!important}}
 </style>
 <section class="stats" aria-label="click بالأرقام"><div class="wrap">
-<div class="stt"><b data-to="50" data-suf="+">٥٠+</b><span>تصميم دعوة تفاعلية</span></div>
-<div class="stt"><b data-to="5">٥</b><span>أنواع دعوات</span></div>
-<div class="stt"><b data-to="6">٦</b><span>نماذج فيديو دعوة</span></div>
-<div class="stt"><b data-to="2">٢</b><span>لغة: عربي وإنجليزي</span></div>
+<div class="stt"><div class="viz"><div class="sfan" id="sfan"><i></i><i></i><i></i><i></i><i></i></div></div><b dir="ltr" data-to="50" data-suf="+">50+</b><span>تصميم دعوة تفاعلية</span></div>
+<div class="stt"><div class="viz"><div class="stypes" id="stypes"><div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></i>تفاعلية</div><div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4zM4 15l4-4 4 4 3-3 5 5M15 9h.01"/></svg></i>بوست صورة</div><div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 9V3h10v6M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></i>كارت + QR</div><div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h13v12H3zM16 10l5-3v10l-5-3"/></svg></i>فيديو</div></div><p class="stn" id="stn">تفاعلية</p></div><b dir="ltr" data-to="4">4</b><span>أنواع دعوات</span></div>
+<div class="stt"><div class="viz"><div class="slang" id="slang"><div class="tg2"><em></em><span class="on">عربي</span><span>EN</span></div><div class="bub" id="sbub">أهلاً بيكم في فرحنا 💜</div></div></div><b dir="ltr" data-to="2">2</b><span>لغة: عربي وإنجليزي</span></div>
 </div></section>
-<script>{const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;const B=[...document.querySelectorAll('.stt b[data-to]')];const fmt=(el,v)=>el.textContent=v.toLocaleString('ar-EG')+(el.dataset.suf||'');
+<script>{const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;const B=[...document.querySelectorAll('.stt b[data-to]')];const fmt=(el,v)=>el.textContent=String(v)+(el.dataset.suf||'');
 const run=el=>{cancelAnimationFrame(el._r);const to=+el.dataset.to,t0=performance.now(),d=RM?1:2200;const step=t=>{const k=Math.min(1,(t-t0)/d),v=Math.round(to*(1-Math.pow(1-k,2.2)));fmt(el,v);if(k<1)el._r=requestAnimationFrame(step)};el._r=requestAnimationFrame(step)};
 if(!RM)B.forEach(el=>fmt(el,0));
-const io=new IntersectionObserver(es=>es.forEach(e=>{const el=e.target;if(e.isIntersecting){if(!el._in){el._in=1;run(el)}}else if(e.intersectionRatio===0&&!RM){el._in=0;cancelAnimationFrame(el._r);fmt(el,0)}}),{threshold:[0,.6]});B.forEach(b=>io.observe(b))}</script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{const el=e.target;if(e.isIntersecting){if(!el._in){el._in=1;run(el)}}else if(e.intersectionRatio===0&&!RM){el._in=0;cancelAnimationFrame(el._r);fmt(el,0)}}),{threshold:[0,.6]});B.forEach(b=>io.observe(b))}
+{const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;const C=[...document.querySelectorAll('.stt')];
+const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.25});C.forEach(c=>io2.observe(c));
+const F=['zein-naira','desert-note','bordeaux-laurel','pearl-shell','cocoa-light','glow-door','moon-mono','olive-deco','love-letter','indigo-bloom','blush-gazebo','chandelier-veil','bold-champagne','henna-mandala','ruby-path','ink-villa','golden-hour','sea-gazebo','jasmine-envelope','pyramid-night','rose-palace','love-note','sunset-sail','velvet-curtain','groovy-sun','moon-night'];
+const fi=[...document.querySelectorAll('#sfan i')];let fo=0;const paint=()=>fi.forEach((e,i)=>{e.style.backgroundImage=`url(thumbs/${F[(fo+i)%F.length]}.webp)`});paint();
+const ty=[...document.querySelectorAll('#stypes>div')];let tk=0;
+const sl=document.getElementById('slang'),bub=document.getElementById('sbub'),G=[['أهلاً بيكم في فرحنا 💜','Welcome to our wedding 💜']];let en=false;
+if(!RM){setInterval(()=>{fo=(fo+1)%F.length;const t=fi[4];t.classList.remove('sw');void t.offsetWidth;t.classList.add('sw');paint()},2400);
+const stn=document.getElementById('stn');setInterval(()=>{ty.forEach((d,i)=>d.classList.toggle('on',i===tk));const nm=ty[tk].textContent.trim();stn.classList.add('out');setTimeout(()=>{stn.textContent=(window.SITE_LANG==='en'&&window.EN_DICT&&EN_DICT[nm])||nm;stn.classList.remove('out')},200);tk=(tk+1)%ty.length},1300);
+setInterval(()=>{en=!en;sl.classList.toggle('en',en);const sp=sl.querySelectorAll('.tg2 span');sp[0].classList.toggle('on',!en);sp[1].classList.toggle('on',en);bub.classList.add('out');setTimeout(()=>{bub.textContent=G[0][en?1:0];bub.dir=en?'ltr':'rtl';bub.classList.remove('out')},300)},2600)}
+else ty[0].classList.add('on')}</script>
 
 <!-- ============ WORK (featured) ============ -->
 <style>
@@ -255,7 +301,7 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{const el=e.target;if(e.isIn
 .shot{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 20px 44px rgba(60,20,80,.22);cursor:zoom-in;border:0;padding:0;background:none;transition:transform .35s}
 .shot:hover{transform:translateY(-6px) rotate(-1deg)}
 .shot img{display:block;height:400px;width:auto}
-.shots.three .shot img{height:360px}
+.shots.three{flex-wrap:nowrap;align-items:center}.shots.three .shot{flex:1 1 0;min-width:0;max-width:190px}.shots.three .shot img{width:100%;height:auto;display:block}
 .shot.sq img{height:300px}
 .shot span{position:absolute;left:10px;bottom:10px;font:700 12px "Tajawal";padding:4px 10px;border-radius:14px;background:rgba(255,255,255,.92);color:#69207a}
 .soonbox{display:grid;place-items:center;text-align:center;width:100%;min-height:380px;border-radius:24px;border:2px dashed var(--line);color:var(--mut);padding:30px}
@@ -282,7 +328,7 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{const el=e.target;if(e.isIn
 .zv .tag{position:absolute;top:12px;right:12px;padding:4px 12px;border-radius:30px;background:rgba(255,255,255,.94);font:700 12px "Tajawal";color:#69207a}
 .zc h3{margin-top:16px;padding:0 6px;font:700 24px "Baloo Bhaijaan 2"}
 .zc .en{padding:0 6px}
-.zc p{padding:0 6px;flex:1;display:block!important}
+.zc p{padding:0 6px;flex:1;display:block!important}.zc .zbt{margin-top:auto}
 .zbt{display:flex;flex-direction:column;gap:8px;margin-top:16px}
 .zbt .btn{width:100%;min-height:48px;font-size:15px}
 .zbt .btn svg{width:14px;height:14px}
@@ -292,7 +338,7 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{const el=e.target;if(e.isIn
   <div class="wrap">
     <p class="kick rv">أنواع الدعوات</p>
     <h2 class="h2 rv">كل مناسبة ليها <em>الشكل اللي يناسبها</em></h2>
-    <p class="lead rv">من اللينك التفاعلي للبوست والستوري والكارت المطبوع: بنعمل دعوتك بالشكل اللي هتبعتيه بيه، ولكل المناسبات من الفرح للحنة والسبوع.</p>
+    <p class="lead rv">من اللينك التفاعلي للبوست والكارت المطبوع والفيديو: بنعمل دعوتك بالشكل اللي هتبعتيه بيه، ولكل المناسبات من الفرح للحنة والسبوع.</p>
     <div class="ftabs rv" id="ftabs" role="tablist" aria-label="أنواع الدعوات"></div>
     <div class="fpanel rv" id="fpanel" role="tabpanel"></div>
   </div>
@@ -356,7 +402,8 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{const el=e.target;if(e.isIn
 .bx.dk{background:radial-gradient(ellipse at 80% 30%,#5b1f6e,#2a0c33 70%);color:#f6ecfb;border:0}.bx.dk h3{color:#fff}.bx.dk p{color:#d9c6e3}
 .bx.wn{background:radial-gradient(ellipse at 30% 20%,#7a1f45,#3a0b20 75%);color:#fbe9f0;border:0}.bx.wn h3{color:#fff}.bx.wn p{color:#eac9d6}
 .b1{grid-column:span 4;display:grid;grid-template-columns:1fr auto;align-items:center;gap:20px}
-.b2{grid-column:span 2}.b3,.b4,.b5,.b6{grid-column:span 2}
+.b2{grid-column:span 2;display:flex;flex-direction:column}.b2 .cdn{margin-top:auto}.b2 .tg{align-self:flex-start}.b3,.b4,.b5{grid-column:span 2;display:flex;flex-direction:column}.b3>.chat,.b4>.devs,.b5>.rs{margin-top:auto}
+.b6{grid-column:span 6;min-height:0;display:flex;align-items:center;justify-content:space-between;gap:30px;padding:34px 44px}.b6 .inf{position:static!important;flex:none;width:200px;transform:none!important}
 .mph{position:relative;width:170px;aspect-ratio:390/844;border-radius:28px;padding:6px;background:#140a19;box-shadow:0 30px 60px rgba(0,0,0,.4),inset 0 0 0 1.5px rgba(255,255,255,.16)}
 .mph::after{content:"";position:absolute;top:11px;left:50%;width:30%;height:12px;margin-left:-15%;border-radius:12px;background:#000}
 .mph i{display:block;width:100%;height:100%;border-radius:23px;background-size:cover;background-position:center top;transition:opacity .5s}
@@ -399,6 +446,7 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{const el=e.target;if(e.isIn
 .ft .ic svg{width:18px;height:18px}.ft h3{font:700 15px "Tajawal";color:var(--txt)}.ft p{display:none}
 .ft .pro{font:700 11px "Tajawal";color:var(--brand2);background:var(--soft);padding:2px 8px;border-radius:20px}
 @media(max-width:980px){.bento{grid-template-columns:1fr 1fr}.b1{grid-column:span 2}.b2,.b3,.b4,.b5{grid-column:span 1}.b6{grid-column:span 2}}
+@media(max-width:640px){.b6{flex-direction:column;text-align:center;padding:26px}.b6 p{margin-inline:auto}}
 @media(max-width:640px){.bento{grid-template-columns:1fr}.b1,.b2,.b3,.b4,.b5,.b6{grid-column:span 1}.b1{grid-template-columns:1fr;justify-items:center;text-align:center}.b1 .sw2{margin-inline:auto}.bx{min-height:0;padding:24px}}
 </style>
 <section class="features" id="features">
@@ -412,7 +460,7 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{const el=e.target;if(e.isIn
       <div class="bx b3 rv"><h3>بضغطة على الواتساب</h3><p>لينك واحد يتبعت لكل حبايبك.</p><div class="chat" id="chat"></div></div>
       <div class="bx b4 rv"><h3>على أي جهاز</h3><p>موبايل، تابلت أو لابتوب، بتظهر مظبوطة.</p><div class="devs"><div class="lap"><div class="sc" id="dlap"></div><div class="bs"></div></div><div class="dph" id="dph"></div></div></div>
       <div class="bx b5 rv"><h3>تأكيد الحضور</h3><p>الردود بتوصلك مرتبة أول بأول.</p><div class="rs"><div class="q">هتشرفونا؟</div><div class="bt"><span class="y">أكيد جاي</span><span>للأسف مش هقدر</span></div><div class="cnt">مثال: <b id="rsn">0</b> ضيف أكدوا</div></div></div>
-      <div class="bx dk b6 rv"><h3>ذكرى بتفضل معاكي</h3><p>اللينك ما بيخلصش، ترجعيله في أي وقت.</p><div class="inf"><svg viewBox="0 0 200 100" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"><path d="M100 50c-20-30-70-30-70 0s50 30 70 0 70-30 70 0-50 30-70 0"/></svg></div></div>
+      <div class="bx dk b6 rv"><div><h3>ذكرى بتفضل معاكي</h3><p>اللينك ما بيخلصش، ترجعيله في أي وقت وتفتكروا اليوم بكل تفاصيله.</p></div><div class="inf"><svg viewBox="0 0 200 100" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"><path d="M100 50c-20-30-70-30-70 0s50 30 70 0 70-30 70 0-50 30-70 0"/></svg></div></div>
     </div>
     <div class="fgrid" id="fgrid"></div>
   </div>
@@ -627,7 +675,7 @@ footer .fbt{display:flex;justify-content:space-between;align-items:center;gap:16
     <div class="fg">
       <div class="fb"><a class="logo" href="#top" aria-label="click. Digital Studio"></a><p>دعوات رقمية تفاعلية لكل مناسباتك، بتتصمم بحب وتوصل لكل حبايبك بـ click واحدة.</p><a class="btn g wa" href="#" data-msg="أهلاً، عايزة أطلب دعوة">كلمينا على الواتساب</a></div>
       <div><h4>الموقع</h4><ul><li><a href="#work">أعمالنا</a></li><li><a href="#formats">أنواع الدعوات</a></li><li><a href="#designs">معرض التصاميم</a></li><li><a href="#pricing">الباقات</a></li><li><a href="#faq">الأسئلة</a></li></ul></div>
-      <div><h4>أنواع الدعوات</h4><ul><li><a href="#designs">دعوة تفاعلية</a></li><li><a href="#formats">بوست صورة</a></li><li><a href="#formats">ستوري</a></li><li><a href="#formats">كارت مطبوع + QR</a></li><li><a href="#formats">فيديو دعوة</a></li></ul></div>
+      <div><h4>أنواع الدعوات</h4><ul><li><a href="#designs">دعوة تفاعلية</a></li><li><a href="#formats">بوست صورة</a></li><li><a href="#formats">كارت مطبوع + QR</a></li><li><a href="#formats">فيديو دعوة</a></li></ul></div>
       <div><h4>المناسبات</h4><ul><li><a href="#occ">فرح</a></li><li><a href="#occ">خطوبة</a></li><li><a href="#occ">كتب كتاب</a></li><li><a href="#occ">حنة</a></li><li><a href="#occ">عيد ميلاد</a></li></ul></div>
     </div>
     <div class="fbt"><small>© ٢٠٢٧ click. Digital Studio</small><button class="totop" id="totop" type="button" aria-label="لفوق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button></div>
@@ -672,8 +720,23 @@ document.querySelectorAll('.wa').forEach(a=>{a.href=wa(a.dataset.msg||'أهلا�
 const T=window.T=[
  ['zein-naira','Zein & Naira','زين ونيرة','فرح','إنجليزي',['#f3e9d8','#7a1426','#c9a96a'],'ظرف كريمي منقوش بختم عنابي، يتفتح على دعوة فيها مونوجرام الحروف والآية، وفيديو العرسان في النص.',['ظرف بختم شمع','فيديو العرسان في النص','نتيجة الشهر ورسايل الضيوف']],
  ['mohamed-huda','Mohamed & Huda','محمد وهدى','فرح','عربي',['#0d1b3d','#f4ecdc','#c9a96a'],'سما كحلي بنجوم وقلوب، وظرف بختم MH يتفتح على كارت كريمي بورد وبوكيه متحرك ونتيجة الشهر.',['نجوم بتتحرك','بوكيه بيتحرك','نتيجة الشهر','رسايل الضيوف']],
+ ["desert-note", "Desert Note", "رسالة الصحرا", "فرح", "عربي", ["#f5ede3", "#7a2034", "#2b211c"], "ستايل مجلة بأسامي كبيرة ورسمة أهرامات، كارت تخدشوه عشان يبان الميعاد، تذكرة طيارة ودريس كود.", ["كارت تخدشوه", "شريط صور فيلم", "تذكرة طيارة", "صور بولارويد بتتقلب", "دفتر الضيوف"]],
+ ["cocoa-light", "Cocoa Light", "خط النور", "فرح", "عربي", ["#35251d", "#f4ece2", "#c79a6b"], "خط نور بيتفتح على دعوة بلون الشوكولاتة: ٣ دواير تخدشوها، ساعة بتلف على فقرات الليلة وكوتشينة صور.", ["٣ دواير تخدشوها", "ساعة البرنامج", "ليلة للكبار", "كوتشينة صور"]],
+ ["bordeaux-laurel", "Bordeaux Laurel", "غصن الغار العنابي", "فرح", "عربي", ["#5e1222", "#c9a35c", "#fbf3e6"], "ظرف عنابي منقوش بغصن غار دهبي بيتفتح على قاعة شموع، ونتيجة في إطار ورد مرسوم وتعليمات الحفل.", ["ظرف بيتفتح", "نتيجة في إطار مرسوم", "تعليمات الحفل"]],
+ ["pearl-shell", "Pearl Shell", "صدفة اللولي", "فرح", "عربي", ["#14233f", "#f7f5f1", "#2bb3b8"], "ظرف كحلي بأربع أجنحة وختم صدفة لولي، بيتفتح على مركب شراعي في الغروب وفرح على البحر.", ["ظرف ٤ أجنحة", "احفظوا الميعاد في إطار موج", "فرح على البحر"]],
+ ["glow-door", "Glow Door", "باب النور", "فرح", "عربي", ["#f8f5f0", "#3b3530", "#b59a6d"], "باب أبيض وسط قوس ورد بيتفتح على نور ولوحة تراس على بحيرة، وحكايتنا في فصول.", ["باب بيتفتح على نور", "حكايتنا في فصول", "ألوان اللبس"]],
+ ["olive-deco", "Olive Deco", "زيتوني ديكو", "فرح", "عربي", ["#1d271b", "#c8a45c", "#efe6cf"], "ورق زيتوني منقوش بيتفتح يمين وشمال على ممشى فوانيس للأهرامات، وكروت آرت ديكو.", ["باب ورق بيتفتح", "ستايل آرت ديكو", "ملاحظات الحفل"]],
+ ["love-letter", "Love Letter", "جواب حب", "فرح", "عربي", ["#fff1ee", "#d6383e", "#3d1f1f"], "ظرف أحمر صغير بقلب بيطلع منه جواب، وصفحة سكراب بوك بصور متلزقة وقلوب.", ["ظرف بيطلع منه جواب", "ستايل سكراب بوك", "نتيجة وعداد"]],
+ ["moon-mono", "Moon Mono", "قمر مكتمل", "فرح", "عربي", ["#fafaf8", "#111111", "#888888"], "أبيض وأسود مينيمال: ختم شمع بيتكسر، غصن لافندر بيترسم، وصورة قمر مكتمل.", ["ختم بيتكسر", "أبيض وأسود", "دريس كود بالألوان"]],
+ ["chandelier-veil", "Chandelier Veil", "النجفة والستارة", "كتب كتاب", "عربي", ["#fbf8f2", "#a8865a", "#4a3f33"], "ظرف عاجي بخاتم مونوجرام دهبي والكارت بيطلع منه، ستاير حرير ونجفة ورسمة عرسان بالخط.", ["الكارت بيطلع من الظرف", "رسمة عرسان بالخط", "برنامج بأيقونات"]],
+ ["blush-gazebo", "Blush Gazebo", "جازيبو الورد", "فرح", "عربي", ["#fdf6f3", "#c47a7f", "#c9a46a"], "باب دهبي وسط قوس ورد بينك والكاميرا بتدخل فيه على جازيبو في جنينة ورد.", ["الكاميرا بتدخل في الباب", "نتيجة في إطار ورد", "رسمة المكان بالخط"]],
+ ["indigo-bloom", "Indigo Bloom", "ورد كحلي", "فرح", "عربي", ["#ffffff", "#1c2d55", "#4a6aa8"], "ورد ألوان مائية كحلي بيفتح على الدعوة، صورتين في أقواس، ودفتر ضيوف على بحر إسكندرية.", ["ورد ألوان مائية", "صور في أقواس", "دفتر الضيوف"]],
+ ["bold-champagne", "Bold Champagne", "شامبين جريء", "فرح", "عربي", ["#f7ebe2", "#7a4630", "#b8865f"], "كلمة «هنتجوز!» ضخمة بستايل ريترو، صف تواريخ واليوم في دايرة، وأيقونات شمبانيا مرسومة.", ["تايبوجرافي جريء", "صف التواريخ", "دريس كود بالألوان"]],
+ ["ruby-path", "Ruby Path", "طريق القلب", "فرح", "عربي", ["#fbf3f1", "#7d1a2c", "#b4485a"], "شاشة عنابي «وصلتلك دعوة» بتتقفل في دايرة، وخط منقط بيلف طول الصفحة وقلب بيمشي عليه.", ["قلب بيمشي مع النزول", "أسبوع الفرح", "هديتنا"]],
+ ["ink-villa", "Ink Villa", "فيلا الحبر", "فرح", "عربي", ["#f7f2e9", "#2d2a26", "#a6844d"], "دعوة عربي فصحى على ورق كريمي، ختم دهبي بحرف عربي ورسومات حبر لفيلا بأقواس ونخل.", ["ختم دهبي بحرف عربي", "رسومات بالحبر", "عربي فصحى"]],
+ ["henna-mandala", "Henna Mandala", "ماندالا الحنة", "حنة", "عربي", ["#1f3b2c", "#b98a3e", "#a5532e"], "ماندالا دهبي بيلف ويكبر ويفتح ليلة الحنة، بنقوش حنة وفقرات الليلة ولبس الألوان.", ["ماندالا بيلف", "نقوش حنة", "ليلة للستات"]],
+ ["golden-hour", "Golden Hour", "ساعة الغروب", "كتب كتاب", "عربي", ["#f6ece1", "#b5562f", "#3b2418"], "بوستر فيلم بشرايط سودا بتتفتح، صور سينمائية وقت الغروب، البرنامج مشاهد، وتترات في النهاية.", ["بوستر فيلم بيتفتح", "البرنامج مشاهد", "تترات النهاية"]],
  ["jasmine-envelope", "Jasmine Envelope", "ظرف الياسمين", "فرح", "عربي", ["#fbf9f4", "#6f7f5e", "#c9a85c"], "ظرف أبيض بختم دهبي وسط الجبسوفيلا والكافور، بيتفتح نصين على جنينة فرح.", ["ظرف بيتفتح نصين", "نتيجة الشهر", "اختيار طرف العريس أو العروسة"]],
- ["golden-arch", "Golden Arch", "القوس الدهبي", "كتب كتاب", "عربي", ["#123238", "#d4af5a", "#fbf6ea"], "قوس مشربية دهبي، والنور اللي في نصه بيتسع ويكشف الجامع بالفوانيس.", ["النور بيتسع ويكشف الجامع", "مناسب لكتب الكتاب", "عداد وخريطة"]],
  ["navy-envelope", "Navy Envelope", "الظرف الكحلي", "فرح", "عربي", ["#121a31", "#c6a15b", "#f7f5f0"], "ظرف كحلي بختم دهبي وورد، بيتفتح على ترابيزة شموع وورد أبيض.", ["ظرف بيتفتح نصين", "ألوان كحلي ودهبي", "عداد وخريطة"]],
  ["ivory-box", "Ivory Box", "العلبة العاجي", "فرح", "عربي", ["#fbf7f0", "#94703c", "#d9bf86"], "علبة عاجي ودهبي غطاها بيترفع وتكشف عروسين صغيرين بيرقصوا.", ["غطا العلبة بيترفع", "نتيجة الشهر", "اختيار الطرف"]],
  ["pearl-key", "Pearl Key", "مفتاح اللولي", "خطوبة", "عربي", ["#fbf8f3", "#8f7048", "#d6bf91"], "كالون دهبي وسط اللولي والستان، والدعوة بتتفتح من فتحة المفتاح.", ["بتتفتح من فتحة المفتاح", "للخطوبة", "نتيجة الشهر"]],
@@ -687,12 +750,8 @@ const T=window.T=[
  ["heart-seal", "Heart Seal", "ختم القلب", "فرح", "عربي", ["#3a0a14", "#d6b48a", "#fbf5f2"], "ظرف بوردو بختم قلب، بيتفتح على نافورة وحمام أبيض.", ["ظرف بيتفتح نصين", "ختم على شكل قلب", "عداد وخريطة"]],
  ["pearl-curtain", "Pearl Curtain", "ستارة اللولي", "فرح", "عربي", ["#4b443c", "#d8c9a8", "#fcfbf8"], "ستارة بيضا متطرزة لولي بتتفتح على قاعة بيضا بنجفة.", ["ستارة لولي بتتفتح", "أبيض ولولي", "عداد وخريطة"]],
  ["joy-door", "Joy Door", "باب الفرح", "فرح", "عربي", ["#2e2118", "#c9a46a", "#fbf7f1"], "باب خشب محفور ومتزيّن بالورد بيتفتح على قاعة نجف.", ["باب بيتفتح", "ورد على الباب", "عداد وخريطة"]],
- ["najaf-palace", "Najaf Palace", "قصر النجف", "فرح", "عربي", ["#0b2a20", "#d4af5a", "#f7f4ec"], "باب زمردي بنقوش دهبي بيتفتح على قاعة نجف كريستال.", ["باب زمردي بيتفتح", "نجف كريستال", "عداد وخريطة"]],
  ["flying-roses", "Flying Roses", "الورد الطاير", "فرح", "عربي", ["#4d1520", "#a3283c", "#fdf8f5"], "ظرف بختم أحمر بيتفتح وورق الورد يطير في كل حتة.", ["ورد بيطير", "ظرف بيتفتح نصين", "عداد وخريطة"]],
- ["mashrabiya-window", "Mashrabiya Window", "شباك المشربية", "كتب كتاب", "عربي", ["#2a1c10", "#d1a35a", "#faf5ec"], "شباك مشربية منوّر من جوه، بيتفتح على حوش إسلامي بفوانيس ونافورة.", ["الشباك بيتفتح", "مناسب لكتب الكتاب", "عداد وخريطة"]],
  ["nile-lanterns", "Nile Lanterns", "فوانيس النيل", "فرح", "عربي", ["#0d1624", "#f0b24a", "#f4f1ea"], "النيل بالليل وفلوكة، وفوانيس بتطير وتنوّر السما.", ["فوانيس بتطير", "النيل بالليل", "عداد وخريطة"]],
- ["white-marble", "White Marble", "رخام أبيض", "فرح", "عربي", ["#111111", "#c9a85c", "#fbfbf9"], "رخام أسود بعروق دهبي بيتشق نصين ويكشف رخام أبيض وكالا.", ["الرخام بيتشق نصين", "مينيمال وشيك", "عداد وخريطة"]],
- ["henna-night", "Henna Night", "ليلة الحنة", "حنة", "عربي", ["#3a170c", "#e0a34a", "#fbf3ea"], "ستارة حمرا بتتفتح على صينية الحنة والشموع ونقش الحنة.", ["ستارة بتتفتح", "لليلة الحنة", "اسم العروسة بس"]],
  ["shabka-box", "Shabka Box", "علبة الشبكة", "خطوبة", "عربي", ["#2a0d18", "#d6b26e", "#fbf7f4"], "علبة قطيفة بوردو غطاها بيترفع ويكشف الدبلة والخاتم.", ["علبة الشبكة بتتفتح", "للخطوبة", "عداد وخريطة"]],
  ["rose-gate", "Rose Gate", "بوابة الورد", "فرح", "عربي", ["#1c2620", "#e8c27a", "#f8f5f0"], "بوابة حديد مغطية ورد ونور، بتتفتح على ممر شموع لفرح في الهوا الطلق.", ["البوابة بتتفتح", "فرح في الهوا الطلق", "عداد وخريطة"]],
  ["sage-gate", "Sage Gate", "بوابة الميرمية", "فرح", "عربي", ["#3c4636", "#c5a463", "#f4f1e8"], "بوابة خضرا فاتحة بنقوش دهبي وهيدرانجيا، بتتفتح على صوبة زجاج.", ["البوابة بتتفتح", "أخضر ودهبي", "نتيجة الشهر"]],
@@ -700,7 +759,6 @@ const T=window.T=[
  ['rose-cameo','Rose Cameo','إطار الورد','فرح','عربي',['#f6ead6','#a95f6c','#b48a4a'],'إطار ورد بيضاوي فينتاج، وتاريخ كبير، وصور العرسان في أقواس.',['الغلاف بيكبر ويدخلك جوه','معرض صور بيتسحب','اختيار طرف العريس أو العروسة']],
  ["pyramid-letter", "Pyramid Letter", "جواب الأهرامات", "فرح", "عربي", ["#fbf7f1", "#a5555f", "#d9b08c"], "ظرف كريمي بختم شمع وردي عليه عين حورس، بيتفتح على ورقة مرسوم عليها الأهرامات والنخل بخط رفيع.", ["ظرف بيتفتح نصين", "رسمة الأهرامات", "نتيجة الشهر"]],
  ["pyramid-night", "Pyramid Night", "ليلة الأهرامات", "فرح", "عربي", ["#25281c", "#4b5a2a", "#d6b25e"], "ظرف زيتوني منقوش بغصن دهبي، بيتفتح على الأهرامات بالليل وممر فوانيس وقمر كامل.", ["ظرف بيتفتح نصين", "فوانيس وقمر", "ألوان زيتوني ودهبي"]],
- ["navy-sky", "Navy Sky", "سما كحلي", "فرح", "عربي", ["#22386b", "#c9a85e", "#f6f8fc"], "ظرف كحلي منقوش بغصن دهبي، بيتفتح على سما زرقا مرسومة بالألوان المائية وسحاب أبيض.", ["ظرف بيتفتح نصين", "سما بالألوان المائية", "نتيجة الشهر"]],
  ["love-note", "Love Note", "جواب حب", "خطوبة", "عربي", ["#fff6f6", "#d3263f", "#f7b2bd"], "جواب أحمر مرح على خلفية بينك بقلوب وكونفيتي، للخطوبة والمناسبات الخفيفة.", ["قلوب وكونفيتي", "ألوان أحمر وبينك", "نتيجة الشهر"]],
  ["groovy-sun", "Groovy Sun", "شمس ريترو", "خطوبة", "عربي", ["#fff8ee", "#d9661f", "#f2b33d"], "تصميم ريترو بورد وأشعة شمس برتقالي ومشمشي، مبهج ومختلف للخطوبة.", ["ستايل ريترو", "ألوان برتقالي ومشمشي", "نتيجة الشهر"]],
  ["white-tulip", "White Tulip", "توليب أبيض", "فرح", "عربي", ["#fbfaf7", "#8d7444", "#cfc2a4"], "ظرف أبيض بسيط بختم دهبي عليه توليبة ورسمة توليب بالقلم، للي بتحب الهدوء والبساطة.", ["ظرف بيتفتح نصين", "ستايل مينيمال", "نتيجة الشهر"]],
@@ -709,7 +767,6 @@ const T=window.T=[
  ["golden-terrace", "Golden Terrace", "تراس الغروب", "فرح", "عربي", ["#c0611e", "#f0b867", "#fdf7f0"], "تراس على البحر وقت الغروب الدهبي، والدعوة بتقرّب عليه وتفتح.", ["افتتاحية بزووم", "غروب دهبي", "نتيجة الشهر"]],
  ['royal-seal','Royal Seal','الختم الملكي','فرح','إنجليزي',['#0f3b2e','#b8924a','#faf7ec'],'ظرف بختم دهبي بيتفتح نصين، وإطار ملكي، ورسمة لمكان الحفل.',['ظرف بيتفتح نصين','رسمة المكان بتترسم قدامك','تأكيد على واتساب وتعديل الرد']],
  ['champagne-night','Champagne Night','ليلة الشمبانيا','فرح','عربي',['#071a38','#d4b06a','#f6ecd9'],'بوكيه ورد على كحلي ودهبي، وقصر مصري منوّر بالليل، ومنيو للبرنامج، وخريطة المكان.',['عربي وإنجليزي','عدّاد دايري للأيام','خريطة المكان الحقيقية']],
- ['emerald-stage','Emerald Stage','المسرح الزمردي','فرح','عربي',['#0b2a1f','#c9a45c','#f8efe2'],'ستارة مسرح زمردي بتتفتح، والدعوة تذكرة دخول الضيف بيقطعها بإيده.',['ستارة بتتفتح','تذكرة تتقطع','حجز عدد المقاعد']],
  ['garden-gate','Garden Gate','بوابة الجنينة','فرح','إنجليزي',['#f4d5d2','#b9606d','#7f9176'],'بوابة حديد عليها ورد بتتفتح على ممر ورد، بروح إنجليزية رومانسية.',['بوابة بتتفتح 3D','برنامج على حجارة ممشى','عدّاد على شكل بتلات']],
  ['golden-fountain','Golden Fountain','النافورة الذهبية','فرح','عربي',['#fbf8f2','#b8924f','#6b4a2c'],'ظرف منقوش بختم دهبي، وكارت دهبي الضيف بيمسحه عشان يكشف الموعد.',['كسر الختم الدهبي','كارت مسح يكشف الموعد','صور بولارويد بتتقلب']],
  ['white-lace','White Lace','دانتيل أبيض','خطوبة','عربي',['#fbf8f2','#ae8749','#e9dfcc'],'حرير ولولي ودانتيل، وظرف عليه ختم شمع بيتفتح والكارت بيطلع منه.',['دانتيل بيلف','ظرف بيتفتح','برنامج على شموع وورد']],
@@ -718,12 +775,11 @@ const T=window.T=[
  ['teal-pearl','Teal Pearl','لؤلؤ تيل','فرح','عربي',['#0b5f63','#c2a46a','#f7f6f2'],'إكليل جاردينيا ولولي، وكارت عليه شريطة تيل بتتفك عشان الكلام يوضح.',['شريطة بتتفك','عدّاد لوليات','بتلات لولي بتقع']],
  ['sea-breeze','Sea Breeze','نسمة البحر','فرح','عربي',['#1d7f8c','#e08f73','#f4ece0'],'فرح على البحر وقت الغروب: قوس خشب، كارت على الرمل وموج بيتحرك.',['موج بيتحرك','كروت شفافة فوق البحر','٣ اختيارات للحضور']],
  ['noor-mihrab','Noor Mihrab','محراب النور','كتب كتاب','عربي',['#2e435d','#b6965a','#f6f0e8'],'محراب منقوش بالهيدرانجيا، شمس داخلة من مشربية، والتاريخ الهجري بيتحسب لوحده.',['التاريخ الهجري','ضل المشربية بيتحرك','برنامج مناسب للعقد']],
- ['damascene-door','Damascene Door','الباب الشامي','كتب كتاب','عربي',['#3b2a1e','#b58a45','#f5eee2'],'باب شامي مطعّم بالصدف بيتفتح على حوش بيت دمشقي فيه نافورة وياسمين.',['باب بيتفتح والكاميرا تدخل','مربعات صدف','عدّاد في أقواس أبلق']],
- ['birthday-rx','Birthday Rx','روشتة عيد ميلاد','عيد ميلاد','عربي',['#1d2b4f','#f1c6c0','#eee7dd'],'عيد ميلاد بفكرة المهنة: الضيف يطفي الشموع، والدعوة روشتة فرحة بختم معتمد.',['شموع بتنطفي بلمسة','روشتة بالجرعات','ينفع لأي مهنة']]];
-const card=window.cardZ=t=>`<article class="card zc rv" data-c="${t[3]}" data-l="${t[4]}"><div class="zv" data-s="${t[0]}" role="button" tabindex="0" aria-label="جربي دعوة ${t[2]}"><div class="zph"><i style="background-image:url(thumbs/in-${t[0]}.webp),url(thumbs/${t[0]}.webp)"></i></div><div class="zcv"><i style="background-image:url(thumbs/${t[0]}.webp)"></i></div><span class="live"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>جربيها لايف</span><span class="tag">${t[3]}</span></div><h3>${t[2]}</h3><span class="en">${t[1]}</span><p>${t[6]}</p><div class="zbt"><a class="btn g wa2" href="#" data-msg="أهلاً، عجبني تصميم ${t[2]} (${t[1]}) وعايزة أطلبه">اختاري التصميم ده</a><button class="btn o" type="button" data-s="${t[0]}"><svg viewBox="0 0 24 24" width="14" height="14"><path d="M8 5v14l11-7z" fill="currentColor"/></svg> جربيها لايف</button></div></article>`;
+ ['damascene-door','Damascene Door','الباب الشامي','كتب كتاب','عربي',['#3b2a1e','#b58a45','#f5eee2'],'باب شامي مطعّم بالصدف بيتفتح على حوش بيت دمشقي فيه نافورة وياسمين.',['باب بيتفتح والكاميرا تدخل','مربعات صدف','عدّاد في أقواس أبلق']]];
+const card=window.cardZ=t=>`<article class="card zc rv" data-c="${t[3]}" data-l="${t[4]}"><div class="zv" data-s="${t[0]}" role="button" tabindex="0" aria-label="جربي دعوة ${t[2]}"><div class="zph"><i style="background-image:url(thumbs/in-${t[0]}.webp),url(thumbs/${t[0]}.webp)"></i></div><div class="zcv"><i style="background-image:url(thumbs/${t[0]}.webp)"></i></div><span class="live"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>جربيها لايف</span><span class="tag">${t[3]}</span></div><h3>${t[2]}</h3><span class="en">${t[1]}</span><div class="zbt"><a class="btn g wa2" href="#" data-msg="أهلاً، عجبني تصميم ${t[2]} (${t[1]}) وعايزة أطلبه">اختاري التصميم ده</a><button class="btn o" type="button" data-s="${t[0]}"><svg viewBox="0 0 24 24" width="14" height="14"><path d="M8 5v14l11-7z" fill="currentColor"/></svg> جربيها لايف</button></div></article>`;
 document.addEventListener('click',e=>{const a=e.target.closest('.wa2');if(a){e.preventDefault();e.stopPropagation();open(wa(a.dataset.msg),'_blank','noopener')}},true);
 $('grid').innerHTML=T.map(card).join('');
-const cats=['الكل','فرح','خطوبة','كتب كتاب','حنة','عيد ميلاد','إنجليزي'];
+const cats=['الكل','فرح','خطوبة','كتب كتاب','حنة','إنجليزي'];
 const nOf=c=>c==='الكل'?T.length:T.filter(t=>t[3]===c||t[4]===c).length;
 $('filters').innerHTML=cats.map((c,i)=>`<button type="button" role="tab" aria-selected="${!i}" class="${i?'':'on'}">${c}<small>${nOf(c).toLocaleString('ar-EG')}</small></button>`).join('');
 $('filters').onclick=e=>{const b=e.target.closest('button');if(!b)return;[...$('filters').children].forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-selected',x===b)});const c=b.firstChild.textContent;
@@ -766,9 +822,8 @@ $('cmpb').onclick=()=>{const o=$('cmp').classList.toggle('open');$('cmpb').setAt
 const FI={link:'M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1',img:'M4 5h16v14H4zM4 15l4-4 4 4 3-3 5 5M15 9h.01',story:'M8 3h8v18H8zM12 7v2M10 13h4',print:'M7 9V3h10v6M7 18H5V10h14v8h-2M7 14h10v7H7z',video:'M4 6h12v12H4zM16 10l5-3v10l-5-3'};
 const FM=[
  ['link','دعوة تفاعلية','لينك بيتفتح على الموبايل','لينك واحد يتبعت على الواتساب، فيه افتتاحية متحركة وعدّاد وخريطة وتأكيد حضور، وممكن صورة أو فيديو العرسان في النص.',['افتتاحية متحركة','تأكيد حضور وردود','صور وفيديو العرسان'],['فرح','خطوبة','كتب كتاب','عيد ميلاد'],'link'],
- ['img','بوست صورة','JPG للواتساب والفيس','صورة واحدة شيك فيها كل بيانات الدعوة، تتبعت في الجروبات أو تتنشر على الفيس والإنستجرام. أسرع وأبسط نوع.',['مقاس مربع أو طولي','جودة عالية للتصوير والطباعة','تسليم في نفس اليوم'],['فرح','خطوبة','كتب كتاب','سبوع','عيد ميلاد'],[['post','فرح'],['post-pyramids','فرح'],['post-night','فرح'],['post-sail','Save the date'],['katb','كتب كتاب',1],['post-sky','فرح',1],['post-groovy','خطوبة'],['post-birthday','عيد ميلاد',1],['sebou','سبوع']]],
- ['story','ستوري','مقاس الستوري والحالة','تصميم طولي بمقاس الستوري وحالة الواتساب، يبان كامل على الشاشة، ومعاه سطر يوجّه الضيوف للينك أو لتأكيد الحضور.',['مقاس ١٠٨٠×١٩٢٠','مناسب للحالة والإنستجرام','ممكن نسخة متحركة'],['فرح','حنة','خطوبة'],[['story','Save the date'],['henna','حنة']]],
- ['print','كارت مطبوع + QR','PDF جاهز للمطبعة','كارت كلاسيكي للطباعة بمقاس ٥×٧ بوصة، عليه QR الضيف يمسحه يفتح الدعوة التفاعلية بالخريطة وتأكيد الحضور.',['ملف PDF بجودة ٣٠٠ نقطة','QR بيفتح الدعوة الرقمية','نفس ألوان دعوتك الرقمية'],['فرح','خطوبة','كتب كتاب'],[['print','كارت + QR'],['print-tulip','أبيض ودهبي'],['print-olive','زيتوني ودهبي'],['print-blush','خطوبة بينك'],['print-bordeaux','بوردو ودهبي'],['print-katb','كتب كتاب']]],
+ ['img','بوست صورة','JPG للواتساب والفيس','صورة واحدة شيك فيها كل بيانات الدعوة، تتبعت في الجروبات أو تتنشر على الفيس والإنستجرام. أسرع وأبسط نوع.',['مربع أو طولي بمقاس الستوري والحالة','جودة عالية للتصوير والطباعة','تسليم في نفس اليوم'],['فرح','خطوبة','كتب كتاب','حنة','سبوع','عيد ميلاد'],[['post','فرح'],['post-pyramids','فرح'],['story','Save the date'],['post-night','فرح'],['henna','حنة'],['post-sail','Save the date'],['katb','كتب كتاب',1],['post-sky','فرح',1],['post-groovy','خطوبة'],['post-birthday','عيد ميلاد',1],['sebou','سبوع']]],
+ ['print','كارت مطبوع + QR','PDF جاهز للمطبعة','كارت كلاسيكي للطباعة بمقاس ٥×٧ بوصة، عليه QR الضيف يمسحه يفتح الدعوة التفاعلية بالخريطة وتأكيد الحضور.',['ملف PDF بجودة ٣٠٠ نقطة','QR بيفتح الدعوة الرقمية','نفس ألوان دعوتك الرقمية'],['فرح','خطوبة','كتب كتاب'],[['print','فرح على البحر'],['print-tulip','رخام ودهبي'],['print-olive','زيتوني ودهبي'],['print-blush','خطوبة بينك'],['print-bordeaux','ليلك وأبيض'],['print-katb','كتب كتاب']]],
  ['video','فيديو دعوة','MP4 للواتساب','فيديو قصير بمزيكا، الأسامي والتفاصيل بتظهر بحركة شيك، وممكن قصتكم من التعارف لحد الفرح بشكل كوميكس.',['من ٢٠ لـ ٣٠ ثانية','طولي بمقاس الموبايل والستوري','بمزيكا على ذوقك'],['فرح','حنة','سبوع','Save the date'],'video']];
 const VIDS=[['v-envelope','الظرف والختم الدهب'],['v-silk','الحرير الأبيض'],['v-save-date','Save the date'],['v-comic','كوميكس قصة حب'],['v-henna','ليلة الحنة'],['v-baby','بشارة مولود']];
 const vcard=v=>`<div class="vph"><video poster="videos/${v[0]}.webp" preload="none" playsinline loop src="videos/${v[0]}.mp4"></video><button class="vplay" type="button" aria-label="تشغيل فيديو ${v[1]}"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></button><span>${v[1]}</span></div>`;
@@ -776,7 +831,7 @@ $('ftabs').innerHTML=FM.map((f,i)=>`<button class="ftab${i?'':' on'}" type="butt
 function showF(i){const f=FM[i];[...$('ftabs').children].forEach((b,j)=>{b.classList.toggle('on',j===i);b.setAttribute('aria-selected',j===i)});
 let vis;if(f[6]==='link')vis=`<div class="shots three"><button class="shot" type="button" data-s="champagne-night"><img src="thumbs/champagne-night.webp" alt="دعوة تفاعلية ليلة الشمبانيا"><span>اضغطي وجربيها</span></button><button class="shot" type="button" data-s="zein-naira"><img src="thumbs/feat-zein-naira-b.webp" alt="دعوة زين ونيرة"><span>فيديو في النص</span></button><button class="shot" type="button" data-s="noor-mihrab"><img src="thumbs/noor-mihrab.webp" alt="دعوة تفاعلية محراب النور"><span>كتب كتاب</span></button></div>`;
 else if(f[6]==='video')vis=`<div class="vrow">${VIDS.slice(0,3).map(vcard).join('')}</div>`;
-else vis=`<div class="shots">${f[6].map(x=>`<button class="shot${x[2]?' sq':''}" type="button" data-img="formats/${x[0]}.jpg"><img src="formats/${x[0]}-sm.webp" alt="${f[1]} — ${x[1]}" loading="lazy"><span>${x[1]}</span></button>`).join('')}</div>`;
+else vis=`<div class="shots${f[6].length>2?' three':''}">${f[6].slice(0,3).map(x=>`<button class="shot${x[2]?' sq':''}" type="button" data-img="formats/${x[0]}.jpg"><img src="formats/${x[0]}-sm.webp" alt="${f[1]} — ${x[1]}" loading="lazy"><span>${x[1]}</span></button>`).join('')}</div>`;
 $('fpanel').innerHTML=`<div><h3>${f[1]}</h3><p>${f[3]}</p><ul>${f[4].map(x=>`<li>${x}</li>`).join('')}</ul><div class="use">${f[5].map(x=>`<span>${x}</span>`).join('')}</div><div class="fbtns"><a class="btn g" href="${wa('أهلاً، عايزة دعوة '+f[1])}" target="_blank" rel="noopener">اطلبي ${f[1]}</a><a class="btn o" href="#designs" data-t="${i}">${i?'كل النماذج':'كل التصاميم التفاعلية'}</a></div></div>${vis}`}
 $('ftabs').onclick=e=>{const b=e.target.closest('.ftab');if(b)showF(+b.dataset.i)};showF(0);
 let lbCur='';function openL(src,alt){const I=$('lbI');lbCur=src;const sm=src.replace(/\.jpg$/,'-sm.webp');I.removeAttribute('src');I.src=sm;I.alt=alt||'';$('lb').classList.add('open');document.body.style.overflow='hidden';const full=new Image();full.onload=()=>{if(lbCur===src)I.src=src};full.src=src}
@@ -797,7 +852,7 @@ $('lb').onclick=()=>shut('lb');
 /* ===== الأسئلة ===== */
 if($('totop'))$('totop').onclick=()=>scrollTo({top:0,behavior:'smooth'});
 if($('ffan')){const f=['sea-gazebo','pyramid-night','jasmine-envelope'].filter(x=>T.some(t=>t[0]===x));[...$('ffan').children].forEach((e,i)=>{if(f[i])e.style.backgroundImage=`url(thumbs/${f[i]}.webp)`})}
-const Q=[['بستلم الدعوة في قد إيه؟','بتستلمي معاينة في نفس اليوم في أغلب الأحوال، وبعد موافقتك بيوصلك اللينك النهائي.'],['ينفع أعدّل بعد ما أستلم؟','أيوه، كل باقة معاها تعديلات، وأي تغيير في الميعاد أو المكان بيتعمل في ثواني من غير ما تبعتي لينك جديد.'],['الضيوف محتاجين يحمّلوا تطبيق؟','لأ خالص. الدعوة بتفتح من الواتساب على أي موبايل أو كمبيوتر على طول.'],['اللينك بيفضل شغال لحد إمتى؟','اللينك بيفضل معاكي، وتقدري ترجعيله كذكرى في أي وقت.'],['إزاي بشوف ردود الضيوف؟','في الباقات اللي فيها تأكيد حضور، بيوصلك لينك تتابعي منه الردود وعدد الحضور، وتقدري تنزليها كملف.'],['ينفع أعدّل تصميم أو أعمل حاجة مخصوصة؟','أيوه، نقدر نغيّر الألوان والصور أو نجمع أفكار من أكتر من تصميم، أو نعملك تصميم من الصفر.'],['بتعملوا أنواع دعوات تانية غير اللينك؟','أيوه: بوست صورة للواتساب والفيس، ستوري، كارت مطبوع عليه QR، وفيديو. وبنعمل كل المناسبات: فرح، خطوبة، كتب كتاب، حنة، سبوع، عيد ميلاد وتخرج.']];
+const Q=[['بستلم الدعوة في قد إيه؟','بتستلمي معاينة في نفس اليوم في أغلب الأحوال، وبعد موافقتك بيوصلك اللينك النهائي.'],['ينفع أعدّل بعد ما أستلم؟','أيوه، كل باقة معاها تعديلات، وأي تغيير في الميعاد أو المكان بيتعمل في ثواني من غير ما تبعتي لينك جديد.'],['الضيوف محتاجين يحمّلوا تطبيق؟','لأ خالص. الدعوة بتفتح من الواتساب على أي موبايل أو كمبيوتر على طول.'],['اللينك بيفضل شغال لحد إمتى؟','اللينك بيفضل معاكي، وتقدري ترجعيله كذكرى في أي وقت.'],['إزاي بشوف ردود الضيوف؟','في الباقات اللي فيها تأكيد حضور، بيوصلك لينك تتابعي منه الردود وعدد الحضور، وتقدري تنزليها كملف.'],['ينفع أعدّل تصميم أو أعمل حاجة مخصوصة؟','أيوه، نقدر نغيّر الألوان والصور أو نجمع أفكار من أكتر من تصميم، أو نعملك تصميم من الصفر.'],['بتعملوا أنواع دعوات تانية غير اللينك؟','أيوه: بوست صورة للواتساب والفيس والستوري، كارت مطبوع عليه QR، وفيديو. وبنعمل كل المناسبات: فرح، خطوبة، كتب كتاب، حنة، سبوع، عيد ميلاد وتخرج.']];
 const QC=['o','o','g','g','g','d','d'];
 $('qa').innerHTML=Q.map((q,i)=>`<details data-c="${QC[i]}"><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
 {let cat='all';const D=[...$('qa').children];const raw=D.map(d=>[d.querySelector('summary').textContent,d.querySelector('p').textContent]);
@@ -879,8 +934,8 @@ const T=window.T||[],$=i=>document.getElementById(i);
 const goD=()=>{const a=document.createElement('a');a.href='#designs';a.style.display='none';document.body.appendChild(a);a.click();a.remove()};
 /* الشريط اللي فوق */
 const VP=[['v-envelope','فرح'],['v-silk','فرح'],['v-henna','حنة'],['v-baby','سبوع']];
-const picks=T.slice(0,18).map(t=>`<button class="sp" type="button" data-s="${t[0]}" aria-label="جربي دعوة ${t[2]}"><i style="background-image:url(thumbs/${t[0]}.webp)"></i><span class="c1">تفاعلية</span><span class="c2">${t[3]}</span><em>جربيها</em></button>`);
-VP.forEach((v,i)=>picks.splice(3+i*4,0,`<button class="sp" type="button" data-vid="1" aria-label="نموذج فيديو دعوة"><i style="background-image:url(videos/${v[0]}.webp)"></i><span class="c1">فيديو</span><span class="c2">${v[1]}</span><em>شوفي الفيديوهات</em></button>`));
+const picks=T.slice(0,18).map(t=>`<button class="sp" type="button" data-s="${t[0]}" aria-label="جربي دعوة ${t[2]}"><i><img src="thumbs/${t[0]}.webp" alt="" decoding="async" onerror="this.onerror=null;this.src='thumbs/in-${t[0]}.webp'"></i><span class="c1">تفاعلية</span><span class="c2">${t[3]}</span><em>جربيها</em></button>`);
+VP.forEach((v,i)=>picks.splice(3+i*4,0,`<button class="sp" type="button" data-vid="1" aria-label="نموذج فيديو دعوة"><i><img src="videos/${v[0]}.webp" alt="" decoding="async"></i><span class="c1">فيديو</span><span class="c2">${v[1]}</span><em>شوفي الفيديوهات</em></button>`));
 if($('srow')){const row=$('srow'),st=row.parentElement;row.innerHTML=picks.join('')+picks.join('');
   const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;let x=0,v=0,drag=false,lx=0,moved=0,hov=false,half=0,last=performance.now();
   const meas=()=>{half=row.scrollWidth/2};meas();addEventListener('resize',meas);
@@ -900,7 +955,8 @@ if($('sw2')&&SW.length){let k=0;const set=i=>{k=i;$('swi').style.opacity=0;setTi
 if($('cdn')){const to=new Date('2027-04-15T20:00:00'),bs=$('cdn').querySelectorAll('b'),ar=n=>n.toLocaleString('ar-EG');const tk=()=>{let s=Math.max(0,Math.floor((to-new Date())/1000));[Math.floor(s/86400),Math.floor(s%86400/3600),Math.floor(s%3600/60),s%60].forEach((v,i)=>bs[i].textContent=ar(v))};tk();setInterval(tk,1000)}
 /* شات واتساب */
 if($('chat')){const th=T[0]?T[0][0]:'';const msgs=[['me','يا جماعة دي دعوة فرحنا، مستنيينكم 💜'],['me',`<div class="lk"><i style="background-image:url(thumbs/${th}.webp)"></i><div><b>دعوة فرح آدم وفرح</b><br><small>اضغط عشان تفتح الدعوة</small></div></div>`],['th','الله!! تحفة بجد 😍 أكيد جايين'],['th','أكدت الحضور خلاص ✨']];
-  const c=$('chat');let i=0;const run=()=>{if(i===0)c.innerHTML='';const m=msgs[i];const d=document.createElement('div');d.className='bb '+m[0];d.innerHTML=m[1]+(m[0]==='me'?'<span class="tk">✓✓</span>':'');c.appendChild(d);requestAnimationFrame(()=>requestAnimationFrame(()=>d.classList.add('in')));i=(i+1)%msgs.length;setTimeout(run,i===0?3800:1400)};
+  const c=$('chat');c.innerHTML=msgs.map(m=>`<div class="bb ${m[0]}">${m[1]}${m[0]==='me'?'<span class="tk">✓✓</span>':''}</div>`).join('');const B2=[...c.children];let i=0;
+  const run=()=>{if(i===0){B2.forEach(d=>d.classList.remove('in'));setTimeout(()=>{B2[0].classList.add('in');i=1;setTimeout(run,1400)},500);return}B2[i].classList.add('in');i=(i+1)%B2.length;setTimeout(run,i===0?3800:1400)};
   new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){o.disconnect();run()}}).observe(c)}
 /* أجهزة */
 if($('dlap')&&T[2]){$('dlap').style.backgroundImage=`url(thumbs/lap-${T[2][0]}.webp)`;$('dph').style.backgroundImage=`url(thumbs/${T[2][0]}.webp)`}
@@ -910,7 +966,7 @@ if($('rsn')){const el=$('rsn');new IntersectionObserver((es,o)=>{if(!es[0].isInt
 if($('hu1')){$('hu1').innerHTML=T.slice(3,8).map((t,i)=>`<i class="tp${i===2?' on':''}" style="background-image:url(thumbs/${t[0]}.webp)"></i>`).join('')}
 if($('hu4')&&T[0])$('hu4').style.backgroundImage=`url(thumbs/${T[0][0]}.webp)`;
 /* مجموعة الدعوات على الرئيسية */
-if($('cgrid')&&window.cardZ){const OC=['الكل','فرح','خطوبة','كتب كتاب','حنة','عيد ميلاد'];const N=6;
+if($('cgrid')&&window.cardZ){const OC=['الكل','فرح','خطوبة','كتب كتاب','حنة'];const N=6;
   const pick=c=>(c==='الكل'?T:T.filter(t=>t[3]===c)).slice(0,N);
   const show=c=>{$('cgrid').innerHTML=pick(c).map(window.cardZ).join('');[...$('ochips').children].forEach(b=>b.classList.toggle('on',b.dataset.c===c));$('cmore').textContent=`شوفي كل التصاميم (${T.length.toLocaleString('ar-EG')})`};
   $('ochips').innerHTML=OC.map(c=>`<button type="button" data-c="${c}">${c}<small>${(c==='الكل'?T.length:T.filter(t=>t[3]===c).length).toLocaleString('ar-EG')}</small></button>`).join('');
